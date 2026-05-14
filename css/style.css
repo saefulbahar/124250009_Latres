@@ -1,0 +1,60 @@
+/* login */
+
+.login-page{
+    background:#4d66d1;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial;
+}
+
+.card-login{
+    width:350px;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.title p{
+    color:gray;
+    font-size:14px;
+}
+
+/* navbar */
+
+.navbar-custom{
+    background:#4d66d1;
+}
+
+.navbar-custom .nav-link{
+    margin-right:10px;
+    font-size:14px;
+}
+
+.navbar-brand{
+    font-weight:bold;
+}
+/* tabel */
+
+.table th{
+    text-align:center;
+}
+
+.table td{
+    vertical-align:middle;
+    text-align:center;
+}
+
+
+/* halaman utama */
+
+.main-page{
+    background:#e9ecf7;
+    min-height:100vh;
+}
